@@ -9,9 +9,13 @@ ehitatud samm-sammulise juhendina ning kujundatud autori isikliku stiili järgi,
 leht järgib ühist kujundusteemat.
 
 **Projekti eesmärgid:**
+
 ● õppida veebilehe struktuuri looma ja ühildama erinevaid alamlehti üheks tervikuks
+
 ● harjutada GitHubi kaudu tiimitööd (branchid, merge, commitid)
+
 ● kasutada põhilisi veebitehnoloogiaid (HTML, CSS, JS) praktilises kontekstis
+
 ● kujundada kasutajasõbralik ja visuaalselt nauditav veebileht
 
 **Lõpptulemus** on “Pommi(poiste) lemmikretseptid” väike, lõbus ja maitsev veebiprojekt, kus

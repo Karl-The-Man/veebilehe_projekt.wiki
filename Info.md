@@ -6,7 +6,7 @@ See veebileht on loodud kolme programmeerimishuvilise **(Pommipoiste)** koostö�
 veebiarenduse põhitõdesid: HTML-i, CSS-i, JavaScripti ning GitHubi koostööd.
 
 Leht koosneb ühisest sissejuhatavast lehest ja kahest eraldi retseptilehest, kus kaks tiimiliiget
-tutvustavad oma lemmiktoitu koos juhiste, piltide ja mõnikord ka videoga. Iga retsept on üles
+tutvustavad oma lemmiktoitu koos juhiste ja piltidega. Iga retsept on üles
 ehitatud samm-sammulise juhendina ning kujundatud autori isikliku stiili järgi, kuid kogu
 leht järgib ühist kujundusteemat.
 

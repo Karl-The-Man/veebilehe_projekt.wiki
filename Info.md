@@ -2,6 +2,8 @@
 
 See veebileht on loodud kolme programmeerimishuvilise **(Pommipoiste)** koostööna.
 
+Pommi(poisid) on Albert Lapsanit, Mattias Reimand ja Karl Elmar Vikat.
+
 **Projekti eesmärk** on tutvustada meie isiklikke lemmikroogi ja samal ajal harjutada
 veebiarenduse põhitõdesid: HTML-i, CSS-i, JavaScripti ning GitHubi koostööd.
 
